@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixel Vault: Survivor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="pixelCanvas"></canvas>
+    <canvas id="fxCanvas"></canvas>
+
+    <div id="hud">
+      <div id="hpBar"><div id="hpFill"></div></div>
+      <div id="currencyDisplay">◆ <span id="currencyValue">0</span></div>
+      <div id="waveDisplay">WAVE <span id="waveValue">1</span></div>
+    </div>
+
+    <div id="mainMenu" class="overlay">
+      <h1>PIXEL VAULT</h1>
+      <p class="subtitle">SURVIVOR</p>
+      <button id="btnPlay">PLAY</button>
+      <button id="btnCustomize">CUSTOMIZE</button>
+      <p class="hint">Press ~ for admin panel</p>
+    </div>
+
+    <div id="customizeMenu" class="overlay hidden">
+      <h2>CUSTOMIZE</h2>
+      <div class="tabRow">
+        <button class="tabBtn active" data-tab="skins">Skins</button>
+        <button class="tabBtn" data-tab="weapons">Weapons</button>
+      </div>
+      <div id="skinsGrid" class="grid"></div>
+      <div id="weaponsGrid" class="grid hidden"></div>
+      <button id="btnBack">BACK</button>
+    </div>
+
+    <div id="gameOverMenu" class="overlay hidden">
+      <h2>YOU FELL</h2>
+      <p id="finalStats"></p>
+      <button id="btnRetry">RETRY</button>
+      <button id="btnMenu">MAIN MENU</button>
+    </div>
+
+    <div id="adminPanel" class="hidden">
+      <h3>ADMIN PANEL</h3>
+      <button data-admin="addCurrency">+500 Shards</button>
+      <button data-admin="unlockAll">Unlock All</button>
+      <button data-admin="godmode">Toggle Godmode</button>
+      <button data-admin="nextWave">Skip Wave</button>
+      <button data-admin="resetSave">Reset Save</button>
+      <div id="debugStats"></div>
+    </div>
+  </div>
+
+<script src="config.js"></script>
+<script src="game.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
